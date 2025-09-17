@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-commerce Header with Tailwind CSS</title>
+    <title>Stowaa -  Ecommerce HTML</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <script>
         tailwind.config = {
             theme: {
@@ -19,7 +20,7 @@
         }
     </script>
 </head>
-<body class=" ">
+<body>
 <header class="header_section">
     <!-- Header Top -->
     <div class="bg-[#051d43] text-white py-2">
@@ -240,8 +241,105 @@
     </div>
 </header>
 
+<!--hero section start-->
+<section class="bg-[#FAFAFA] py-12 lg:py-24">
+    <div class="swiper hero-slider container mx-auto px-4">
+        <div class="swiper-wrapper">
 
-</body>
-</html>
+            <div class="swiper-slide">
+                <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-center">
+                    <div class="lg:w-5/12 text-center lg:text-left mb-10 lg:mb-0">
+                            <span class="inline-block bg-yellow-400 text-black text-[10px] font-medium uppercase tracking-[4px] px-4 py-1.5 rounded-full mb-3">
+                                Clothing
+                            </span>
+                        <h2 class="text-4xl md:text-5xl font-bold text-gray-800 my-4">
+                            UP TO 20% OFF<br>SPEAKERS
+                        </h2>
+                        <p class="text-gray-600 uppercase mb-5 tracking-wider">
+                            The Best Gadgets Collection 2021
+                        </p>
+                        <div class="flex items-baseline justify-center lg:justify-start space-x-3 mb-8">
+                            <span class="text-gray-400 line-through text-lg font-medium">$430.00</span>
+                            <span class="text-pink-500 text-3xl font-semibold">$350.00</span>
+                        </div>
+                        <a href="#" class="inline-block bg-pink-500 text-white font-semibold py-3 px-8 rounded-md hover:bg-pink-600 transition-colors duration-300">
+                            Start Buying
+                        </a>
+                    </div>
+                    <div class="lg:w-[500px] ">
+                        <img src="assets/images/slider/slider_image_1.png" alt="TP-Link Deco Speakers" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-center">
+                    <div class="lg:w-5/12 text-center lg:text-left mb-10 lg:mb-0">
+                            <span class="inline-block bg-yellow-400 text-black text-[10px] font-medium uppercase tracking-[4px] px-4 py-1.5 rounded-full mb-3">
+                                Electronics
+                            </span>
+                        <h2 class="text-4xl md:text-5xl font-bold text-gray-800 my-4">
+                            NEW ARRIVAL<br>DRONES
+                        </h2>
+                        <p class="text-gray-600 uppercase mb-5 tracking-wider">
+                            Latest Technology Collection 2025
+                        </p>
+                        <div class="flex items-baseline justify-center lg:justify-start space-x-3 mb-8">
+                            <span class="text-gray-400 line-through text-lg font-medium">$1250.00</span>
+                            <span class="text-pink-500 text-3xl font-semibold">$999.00</span>
+                        </div>
+                        <a href="#" class="inline-block bg-pink-500 text-white font-semibold py-3 px-8 rounded-md hover:bg-pink-600 transition-colors duration-300">
+                            Explore Now
+                        </a>
+                    </div>
+                    <div class="lg:w-[650px]">
+                        <img src="assets/images/slider/slider_image_2.png" alt="Drone" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+
+<!-- promotion_section - start
+================================================== -->
+<section class="promotion_section max-w-[1200px] px-[15px] mx-auto">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-wrap -mx-4">
+            <div class="w-full lg:w-1/2 px-4">
+                <div class="flex items-center justify-between p-10 mt-8 min-h-[270px] bg-gray-100 relative overflow-hidden group">
+                    <div class="order-1 inline-flex justify-center items-center min-h-[200px] -ml-10">
+                        <img src="assets/images/promotion/banner_img_1.png" alt="" class="transition-transform duration-500 transform group-hover:scale-108 max-h-[190px]">
+                    </div>
+                    <div class="z-10 max-w-xs pr-16 relative">
+                        <h3 class="text-[30px] font-medium mb-2">Protective sleeves <span class="block text-pink-600">combo.</span></h3>
+                        <p class="text-gray-600 text-sm mb-6">It is a long established fact that a reader will be distracted</p>
+                        <a class="inline-block py-2 px-4 text-white font-semibold rounded-lg shadow-md bg-pink-500 hover:bg-pink-700 transition-colors" href="shop_details.html">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 px-4">
+                <div class="flex items-center justify-between p-10 mt-8 min-h-[270px] bg-gray-100 relative overflow-hidden group">
+                    <div class="order-1 inline-flex justify-center items-center min-h-[200px] -ml-10">
+                        <img src="assets/images/promotion/banner_img_2.png" alt="" class="transition-transform duration-500 transform group-hover:scale-108 max-h-[190px]">
+                    </div>
+                    <div class="z-10 max-w-xs pr-16 relative">
+                        <h3 class="text-[30px] font-medium mb-2">Nutrillet blender <span class="block text-pink-600">combo.</span></h3>
+                        <p class="text-gray-600 text-sm mb-6">It is a long established fact that a reader will be distracted</p>
+                        <a class="inline-block py-2 px-4 text-white font-semibold rounded-lg shadow-md bg-pink-500 hover:bg-pink-700 transition-colors" href="shop_details.html">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- promotion_section - end
+================================================== -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="./js/javascript.js"></script>
 </body>
 </html>

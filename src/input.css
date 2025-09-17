@@ -1,1 +1,18 @@
 @import "tailwindcss";
+.hero-slider .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: #D1D5DB; /* Equivalent to Tailwind's gray-300 */
+    opacity: 1;
+    transition: background-color 0.3s ease;
+}
+
+.hero-slider .swiper-pagination-bullet-active {
+    background-color: #EC4899; /* Equivalent to Tailwind's pink-500 */
+}
+
+.hero-slider .swiper-pagination {
+    position: relative;
+    margin-top: 2rem; /* Add space between slider and pagination */
+    bottom: auto; /* Reset default absolute positioning */
+}
