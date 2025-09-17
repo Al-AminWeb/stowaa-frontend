@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Header with Tailwind CSS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2329D6',
+                        secondary: '#051d43',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class=" ">
+<header class="header_section">
+    <!-- Header Top -->
+    <div class="bg-[#051d43] text-white py-2">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between max-w-[1200px] px-[15px] mx-auto">
+                <div class="w-full md:w-1/2 mb-2 md:mb-0">
+                    <ul class="flex flex-wrap space-x-4">
+                        <li>
+                            <div class="flex items-center space-x-2">
+                                <div class="w-6 h-4">
+                                    <img src="./assets/images/flug/flug_uk.png" alt="UK Flag" class="w-full h-full object-cover">
+                                </div>
+                                <label>
+                                    <select class="bg-transparent text-sm border-none focus:border-primary focus:ring-1 focus:ring-primary cursor-pointer   bg-no-repeat bg-right">
+                                        <option class="text-black">Select Your Language</option>
+                                        <option value="1" selected class="text-black hover:text-orange-500">English</option>
+                                        <option value="2" class="text-black hover:text-orange-500" >Bangla</option>
+                                        <option value="3" disabled class="text-black hover:text-orange-500">Arabic</option>
+                                        <option value="4" class="text-black hover:text-orange-500">Hebrew</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm">Currency:</span>
+                                <label>
+                                    <select class="bg-transparent text-sm border-none focus:border-primary focus:ring-1 focus:ring-primary cursor-pointer py-1 pr-7 bg-no-repeat bg-right">
+                                        <option data-display="Select Option">Select Your Currency</option>
+                                        <option value="united States Dollar" selected>USD</option>
+                                        <option value="Armenian Dram">AMD</option>
+                                        <option value="Australian Dollar" disabled>AUD</option>
+                                        <option value="Austria">EUR</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 text-right">
+                    <p class="text-sm">Call us toll free: <strong class="font-semibold">+1888 234 5678</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Middle -->
+    <div class="py-4 border-b ">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between max-w-[1200px] px-[15px] mx-auto">
+                <!-- Logo -->
+                <div class="w-full md:w-1/4 mb-4 md:mb-0">
+                    <a href="index.html" class="inline-block">
+                        <img src="assets/images/logo/logo_1x.png" alt="Logo" class="h-10 md:h-12">
+                    </a>
+                </div>
+
+                <!-- Search Form -->
+                <form action="#" class="">
+                    <div class="flex items-center border-2 border-[#051d43] h-[48px]">
+
+                        <!-- Select -->
+                        <div class="relative w-2/5 h-full">
+                            <label>
+                                <select
+                                        class="w-full h-full pl-[30px] pr-10 text-[14px] font-medium text-[#252525] bg-transparent border-none focus:outline-none appearance-none"
+                                >
+                                    <option data-display="All Categories">Select A Category</option>
+                                    <option value="1">New Arrival Products</option>
+                                    <option value="2">Most Popular Products</option>
+                                    <option value="3">Deals of the day</option>
+                                    <option value="4">Mobile Accessories</option>
+                                    <option value="5">Computer Accessories</option>
+                                    <option value="6">Consumer Electronics</option>
+                                    <option value="7">Automobiles & Motorcycles</option>
+                                </select>
+                            </label>
+                            <!-- Divider line -->
+                            <span
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 w-px h-[40px] bg-[#d5d5d5]"
+                            ></span>
+                        </div>
+
+                        <!-- Input + Button -->
+                        <div class="relative w-3/5 h-full">
+                            <input
+                                    type="search"
+                                    name="search"
+                                    placeholder="Search Products..."
+                                    class="w-full h-full pl-[40px] pr-[48px] text-[14px] text-[#252525] bg-transparent border-none focus:outline-none"
+                            >
+                            <button
+                                    type="submit"
+                                    class="absolute top-0 right-[-2px] w-[48px] h-[48px] bg-[#051d43] text-white text-[20px] flex items-center justify-center"
+                            >
+                                <i class="far fa-search"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+
+
+                <!-- Cart & Mobile Menu -->
+                <div class="w-full md:w-1/4 flex justify-end items-center space-x-4 ">
+                    <button class="md:hidden text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                    <button class="flex items-center space-x-2 text-gray-700 hover:text-primary transition-colors">
+                        <div class="relative">
+                            <i class="fas fa-shopping-cart text-xl"></i>
+                            <span class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                        </div>
+                        <span class="hidden md:block font-medium">$909.00</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Bottom -->
+    <div class="bg-white py-3 shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between max-w-[1200px] px-[15px] mx-auto">
+                <!-- Categories Dropdown -->
+                <div class="w-full md:w-1/4 mb-3 md:mb-0">
+                    <button class="flex items-center space-x-2 bg-primary text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-colors w-full justify-center md:justify-start">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                        <span>Browse categories</span>
+                    </button>
+                </div>
+
+                <!-- Main Navigation -->
+                <div class="w-full md:w-2/4 mb-3 md:mb-0">
+                    <nav class="hidden md:flex justify-center space-x-8">
+                        <div class="group relative">
+                            <a href="#" class="text-gray-700 hover:text-primary font-medium transition-colors">Home</a>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md p-2 z-10 w-40">
+                                <a href="index.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Home default</a>
+                                <a href="index-2.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Home style 2</a>
+                            </div>
+                        </div>
+
+                        <div class="group relative">
+                            <a href="#" class="text-gray-700 hover:text-primary font-medium transition-colors">Shop</a>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md p-2 z-10 w-40">
+                                <a href="shop_grid.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Shop Grid</a>
+                                <a href="shop_list.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Shop List</a>
+                                <a href="shop_details.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Shop Details</a>
+                            </div>
+                        </div>
+
+                        <div class="group relative">
+                            <a href="#" class="text-gray-700 hover:text-primary font-medium transition-colors">Blog</a>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md p-2 z-10 w-48">
+                                <a href="blog.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Blog Standard</a>
+                                <a href="blog-left-sidebar.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Blog Left sidebar</a>
+                                <a href="blog-fullwidth.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Blog Full width</a>
+                                <a href="blog_details.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Blog Details</a>
+                            </div>
+                        </div>
+
+                        <div class="group relative">
+                            <a href="#" class="text-gray-700 hover:text-primary font-medium transition-colors">Pages</a>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-md p-2 z-10 w-48">
+                                <a href="about.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">About Us</a>
+                                <a href="team.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Team</a>
+                                <a href="account.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">My Account</a>
+                                <a href="register.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Register</a>
+                                <a href="cart.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">Shopping Cart</a>
+                                <a href="error.html" class="block px-4 py-2 text-sm hover:bg-gray-100 rounded">404 Error</a>
+                            </div>
+                        </div>
+
+                        <a href="contact.html" class="text-gray-700 hover:text-primary font-medium transition-colors">Contact Us</a>
+                    </nav>
+                </div>
+
+                <!-- Header Icons -->
+                <div class="w-full md:w-1/4">
+                    <ul class="flex justify-center md:justify-end space-x-6">
+                        <li>
+                            <a href="contact.html" class="text-gray-600 hover:text-primary transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="compare.html" class="text-gray-600 hover:text-primary transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="wishlist.html" class="text-gray-600 hover:text-primary transition-colors relative">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                                </svg>
+                                <span class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="account.html" class="text-gray-600 hover:text-primary transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+</body>
+</html>
+</body>
+</html>
