@@ -7,6 +7,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- put in <head> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/icofont/1.0.1/css/icofont.min.css">
+
     <script>
         tailwind.config = {
             theme: {
@@ -106,17 +109,19 @@
 
                         <!-- Input + Button -->
                         <div class="relative w-3/5 h-full">
-                            <input
-                                    type="search"
-                                    name="search"
-                                    placeholder="Search Products..."
-                                    class="w-full h-full pl-[40px] pr-[48px] text-[14px] text-[#252525] bg-transparent border-none focus:outline-none"
-                            >
+                            <label>
+                                <input
+                                        type="search"
+                                        name="search"
+                                        placeholder="Search Products..."
+                                        class="w-full h-full pl-[40px] pr-[48px] text-[14px] text-[#252525] bg-transparent border-none focus:outline-none"
+                                >
+                            </label>
                             <button
                                     type="submit"
                                     class="absolute top-0 right-[-2px] w-[48px] h-[48px] bg-[#051d43] text-white text-[20px] flex items-center justify-center"
                             >
-                                <i class="far fa-search"></i>
+                                <i class="fa-solid fa-magnifying-glass"></i>
                             </button>
                         </div>
 
@@ -340,7 +345,7 @@
 <!-- promotion_section - end
 ================================================== -->
 
-<!-- products-with-sidebar-section - start
+<!-- Best selling
 ================================================== -->
 <div class="best-selling-products max-w-[1200px] px-[15px] mx-auto mt-8">
     <div class="flex items-center justify-between mb-8 ">
@@ -348,7 +353,7 @@
         <div class="view-all text-sm font-medium">
             <a href="#" class="flex items-center space-x-1 text-gray-800 hover:text-pink-600 transition-colors">
                 <span>View all</span>
-                <i class="fal fa-long-arrow-right"></i>
+                <i class="fa-solid fa-arrow-right"></i>
             </a>
         </div>
     </div>
@@ -374,7 +379,11 @@
                 <h4 class="text-lg font-semibold"><a href="#" class="hover:underline">Macbook Pro</a></h4>
                 <p class="text-sm text-gray-500 mt-1"><a href="#">Apple MacBook Pro13.3″ Laptop with new Touch bar ID </a></p>
                 <div class="rating flex items-center text-yellow-400 mt-2">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
                 </div>
                 <span class="price flex items-center mt-2 space-x-2">
                     <ins class="no-underline text-xl font-bold text-gray-900">$471.48</ins>
@@ -544,6 +553,39 @@
             </div>
         </div>
 
+
+        <div class="bg-white p-4 shadow-md rounded-lg group transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+            <div class="relative product-pic overflow-hidden">
+                <img src="assets/images/shop/product-img-24.png" alt="" class="w-full h-auto transition-opacity duration-300 group-hover:opacity-80">
+                <span class="theme-badge-2 absolute top-2 left-2 bg-pink-600 text-white px-2 py-1 text-xs font-bold rounded-full z-10">25% off</span>
+                <div class="actions absolute inset-0 flex items-center justify-center space-x-2 opacity-0 invisible transition-all duration-300 group-hover:opacity-100 group-hover:visible">
+                    <a href="#" class="bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <svg role="img" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Favourite</title> <path d="M12,21 L10.55,19.7051771 C5.4,15.1242507 2,12.1029973 2,8.39509537 C2,5.37384196 4.42,3 7.5,3 C9.24,3 10.91,3.79455041 12,5.05013624 C13.09,3.79455041 14.76,3 16.5,3 C19.58,3 22,5.37384196 22,8.39509537 C22,12.1029973 18.6,15.1242507 13.45,19.7149864 L12,21 Z"/> </svg>
+                    </a>
+                    <a href="#" class="bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <svg role="img" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Shuffle</title> <path d="M21 16.0399H17.7707C15.8164 16.0399 13.9845 14.9697 12.8611 13.1716L10.7973 9.86831C9.67384 8.07022 7.84196 7 5.88762 7L3 7"/> <path d="M21 7H17.7707C15.8164 7 13.9845 8.18388 12.8611 10.1729L10.7973 13.8271C9.67384 15.8161 7.84196 17 5.88762 17L3 17"/> <path d="M19 4L22 7L19 10"/> <path d="M19 13L22 16L19 19"/> </svg>
+                    </a>
+                    <a class="quickview_btn bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300" data-bs-toggle="modal" href="#quickview_popup" role="button" tabindex="0">
+                        <svg width="24px" height="24px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Visible (eye)</title> <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"/> <circle cx="12" cy="12" r="3"/> </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="details pt-4">
+                <h4 class="text-lg font-semibold"><a href="#" class="hover:underline">Mac Mini</a></h4>
+                <p class="text-sm text-gray-500 mt-1"><a href="#">Apple MacBook Pro13.3″ Laptop with new Touch bar ID </a></p>
+                <div class="rating flex items-center text-yellow-400 mt-2">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price flex items-center mt-2 space-x-2">
+                    <ins class="no-underline text-xl font-bold text-gray-900">$471.48</ins>
+                    <del aria-hidden="true" class="text-gray-400">$904.21</del>
+                </span>
+                <div class="add-cart-area mt-4">
+                    <button class="add-to-cart w-full py-2 px-4 text-black font-bold border rounded-md hover:bg-pink-600 transition-colors duration-300">Add to cart</button>
+                </div>
+            </div>
+        </div>
+
         <div class="bg-white p-4 shadow-md rounded-lg group transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
             <div class="relative product-pic overflow-hidden">
                 <img src="assets/images/shop/product-img-23.png" alt="" class="w-full h-auto transition-opacity duration-300 group-hover:opacity-80">
@@ -575,36 +617,6 @@
             </div>
         </div>
 
-        <div class="bg-white p-4 shadow-md rounded-lg group transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
-            <div class="relative product-pic overflow-hidden">
-                <img src="assets/images/shop/product-img-21.png" alt="" class="w-full h-auto transition-opacity duration-300 group-hover:opacity-80">
-                <span class="theme-badge absolute top-2 left-2 bg-pink-600 text-white px-2 py-1 text-xs font-bold rounded-full z-10">Sale</span>
-                <div class="actions absolute inset-0 flex items-center justify-center space-x-2 opacity-0 invisible transition-all duration-300 group-hover:opacity-100 group-hover:visible">
-                    <a href="#" class="bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300">
-                        <svg role="img" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Favourite</title> <path d="M12,21 L10.55,19.7051771 C5.4,15.1242507 2,12.1029973 2,8.39509537 C2,5.37384196 4.42,3 7.5,3 C9.24,3 10.91,3.79455041 12,5.05013624 C13.09,3.79455041 14.76,3 16.5,3 C19.58,3 22,5.37384196 22,8.39509537 C22,12.1029973 18.6,15.1242507 13.45,19.7149864 L12,21 Z"/> </svg>
-                    </a>
-                    <a href="#" class="bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300">
-                        <svg role="img" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Shuffle</title> <path d="M21 16.0399H17.7707C15.8164 16.0399 13.9845 14.9697 12.8611 13.1716L10.7973 9.86831C9.67384 8.07022 7.84196 7 5.88762 7L3 7"/> <path d="M21 7H17.7707C15.8164 7 13.9845 8.18388 12.8611 10.1729L10.7973 13.8271C9.67384 15.8161 7.84196 17 5.88762 17L3 17"/> <path d="M19 4L22 7L19 10"/> <path d="M19 13L22 16L19 19"/> </svg>
-                    </a>
-                    <a class="quickview_btn bg-white p-2 rounded-full hover:bg-pink-500 hover:text-white transition-colors duration-300" data-bs-toggle="modal" href="#quickview_popup" role="button" tabindex="0">
-                        <svg width="24px" height="24px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="#2329D6" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" fill="none" class="w-6 h-6"> <title>Visible (eye)</title> <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"/> <circle cx="12" cy="12" r="3"/> </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="details pt-4">
-                <h4 class="text-lg font-semibold"><a href="#" class="hover:underline">Apple Watch</a></h4>
-                <p class="text-sm text-gray-500 mt-1"><a href="#">Apple Watch Series 7 case Pair any band with cool design</a></p>
-                <div class="rating flex items-center text-yellow-400 mt-2">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-                </div>
-                <span class="price flex items-center mt-2 space-x-2">
-                    <ins class="no-underline text-xl font-bold text-gray-900">$471.48</ins>
-                </span>
-                <div class="add-cart-area mt-4">
-                    <button class="add-to-cart w-full py-2 px-4 text-black font-bold border rounded-md hover:bg-pink-600 transition-colors duration-300">Add to cart</button>
-                </div>
-            </div>
-        </div>
 
     </div>
 
@@ -719,9 +731,484 @@
     </section>
 
 
+    <section class="mt-10">
+        <div class="container mx-auto px-4">
+            <!-- Section Title -->
+            <div class="mb-6">
+                <h3 class="text-[22px] font-semibold text-[#252525]">Recently Viewed Products</h3>
+            </div>
+
+            <!-- Viewed Products Wrapper -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Single Product Group -->
+                <div class="space-y-6">
+                    <!-- Product Item -->
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_1.png" alt="Electronics" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">Electronics</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Product Item -->
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_2.png" alt="PC & Laptop" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">PC & Laptop</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second Product Group -->
+                <div class="space-y-6">
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_3.png" alt="Tables & Mobiles" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">Tables & Mobiles</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_4.png" alt="Accessories" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">Accessories</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Third Product Group -->
+                <div class="space-y-6">
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_5.png" alt="TV & Audio" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">TV & Audio</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center border border-[#e5e8ec] p-5 mt-3 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:border-[#f02757]">
+                        <div class="flex items-center justify-center max-w-[160px] mr-5">
+                            <img src="assets/images/viewed_products/viewed_product_img_6.png" alt="Games & Consoles" class="max-w-[140px]" />
+                        </div>
+                        <div>
+                            <h3 class="text-[18px] font-medium text-[#252525] mb-2 leading-none">Games & Consoles</h3>
+                            <ul class="space-y-1 text-[#71737a] text-[15px]">
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Computers</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Laptop</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Macbook</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">Accessories</a></li>
+                                <li><a href="#!" class="hover:text-[#f02757] transition">More...</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <!-- Tabs -->
+        <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-8">
+            <button class="rounded-full px-6 py-2 font-semibold text-white bg-pink-500 shadow">Best Seller</button>
+            <button class="rounded-full px-6 py-2 font-semibold bg-white hover:bg-pink-100 text-gray-700 border border-gray-200">Our Product</button>
+            <button class="rounded-full px-6 py-2 font-semibold bg-white hover:bg-pink-100 text-gray-700 border border-gray-200">New Product</button>
+            <button class="rounded-full px-6 py-2 font-semibold bg-white hover:bg-pink-100 text-gray-700 border border-gray-200">Hot Deal</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Product Card -->
+            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">
+                <span class="absolute top-2 left-2 bg-yellow-400 text-xs font-semibold px-2 py-1 rounded">SALE</span>
+                <div class="relative">
+                    <img src="assets/images/shop/product-img-24.png" alt="Imac" class="w-full rounded-t-2xl" />
+                    <button class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-pink-500 text-white text-xs px-3 py-1 rounded-full shadow hover:bg-pink-600">
+                        <i class="fa-solid fa-eye mr-1"></i> Quick View
+                    </button>
+                </div>
+                <div class="p-4 text-center">
+                    <h3 class="font-semibold text-lg">Imac 29"</h3>
+                    <div class="flex justify-center text-yellow-400 mt-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="mt-2 text-pink-500 font-semibold">$471.48 <span class="text-gray-400 line-through text-sm">$904.21</span></p>
+                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Repeat for other products -->
+            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">
+                <span class="absolute top-2 right-2 bg-green-500 text-xs text-white font-semibold px-2 py-1 rounded">NEW</span>
+                <div class="relative">
+                    <img src="assets/images/shop/product-img-21.png" alt="Apple Watch" class="w-full rounded-t-2xl" />
+                    <button class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-pink-500 text-white text-xs px-3 py-1 rounded-full shadow hover:bg-pink-600">
+                        <i class="fa-solid fa-eye mr-1"></i> Quick View
+                    </button>
+                </div>
+                <div class="p-4 text-center">
+                    <h3 class="font-semibold text-lg">Apple Watch</h3>
+                    <div class="flex justify-center text-yellow-400 mt-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-alt"></i>
+                    </div>
+                    <p class="mt-2 text-pink-500 font-semibold">$471.48 <span class="text-gray-400 line-through text-sm">$904.21</span></p>
+                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Macbook Pro -->
+            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">
+                <span class="absolute top-2 left-2 bg-yellow-400 text-xs font-semibold px-2 py-1 rounded">SALE</span>
+                <div class="relative">
+                    <img src="assets/images/shop/product_img_12.png" alt="Macbook" class="w-full rounded-t-2xl" />
+                    <button class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-pink-500 text-white text-xs px-3 py-1 rounded-full shadow hover:bg-pink-600">
+                        <i class="fa-solid fa-eye mr-1"></i> Quick View
+                    </button>
+                </div>
+                <div class="p-4 text-center">
+                    <h3 class="font-semibold text-lg">Macbook Pro</h3>
+                    <div class="flex justify-center text-yellow-400 mt-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="mt-2 text-pink-500 font-semibold">$471.48 <span class="text-gray-400 line-through text-sm">$904.21</span></p>
+                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- iPhone 13 -->
+            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">
+                <span class="absolute top-2 left-2 bg-pink-500 text-xs text-white font-semibold px-2 py-1 rounded">25% OFF</span>
+                <div class="relative">
+                    <img src="assets/images/shop/product-img-27.png" alt="iPhone" class="w-full rounded-t-2xl" />
+                    <button class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-pink-500 text-white text-xs px-3 py-1 rounded-full shadow hover:bg-pink-600">
+                        <i class="fa-solid fa-eye mr-1"></i> Quick View
+                    </button>
+                </div>
+                <div class="p-4 text-center">
+                    <h3 class="font-semibold text-lg">iPhone 13</h3>
+                    <div class="flex justify-center text-yellow-400 mt-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="mt-2 text-pink-500 font-semibold">$471.48 <span class="text-gray-400 line-through text-sm">$904.21</span></p>
+                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Repeat 4 more dummy cards -->
+<!--            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">-->
+<!--                <img src="assets/images/shop/product-img-22.png" alt="Product" class="w-full rounded-t-2xl" />-->
+<!--                <div class="p-4 text-center">-->
+<!--                    <h3 class="font-semibold text-lg">Mac Mini</h3>-->
+<!--                    <div class="flex justify-center text-yellow-400 mt-1">-->
+<!--                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>-->
+<!--                        <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i>-->
+<!--                    </div>-->
+<!--                    <p class="mt-2 text-pink-500 font-semibold">$299.99 <span class="text-gray-400 line-through text-sm">$399.99</span></p>-->
+<!--                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">-->
+<!--                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart-->
+<!--                    </button>-->
+<!--                </div>-->
+<!--            </div>-->
+
+<!--            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">-->
+<!--                <img src="https://via.placeholder.com/300x250" alt="Product" class="w-full rounded-t-2xl" />-->
+<!--                <div class="p-4 text-center">-->
+<!--                    <h3 class="font-semibold text-lg">iPad Mini</h3>-->
+<!--                    <div class="flex justify-center text-yellow-400 mt-1">-->
+<!--                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i>-->
+<!--                    </div>-->
+<!--                    <p class="mt-2 text-pink-500 font-semibold">$350.00</p>-->
+<!--                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">-->
+<!--                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart-->
+<!--                    </button>-->
+<!--                </div>-->
+<!--            </div>-->
+
+<!--            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">-->
+<!--                <img src="https://via.placeholder.com/300x250" alt="Product" class="w-full rounded-t-2xl" />-->
+<!--                <div class="p-4 text-center">-->
+<!--                    <h3 class="font-semibold text-lg">Mac Studio</h3>-->
+<!--                    <div class="flex justify-center text-yellow-400 mt-1">-->
+<!--                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>-->
+<!--                        <i class="fa-solid fa-star-half-alt"></i><i class="fa-regular fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i>-->
+<!--                    </div>-->
+<!--                    <p class="mt-2 text-pink-500 font-semibold">$499.00</p>-->
+<!--                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">-->
+<!--                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart-->
+<!--                    </button>-->
+<!--                </div>-->
+<!--            </div>-->
+
+<!--            <div class="bg-white rounded-2xl shadow hover:shadow-lg transition relative overflow-hidden">-->
+<!--                <img src="https://via.placeholder.com/300x250" alt="Product" class="w-full rounded-t-2xl" />-->
+<!--                <div class="p-4 text-center">-->
+<!--                    <h3 class="font-semibold text-lg">AirPods</h3>-->
+<!--                    <div class="flex justify-center text-yellow-400 mt-1">-->
+<!--                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>-->
+<!--                        <i class="fa-regular fa-star"></i>-->
+<!--                    </div>-->
+<!--                    <p class="mt-2 text-pink-500 font-semibold">$199.00</p>-->
+<!--                    <button class="mt-3 bg-gray-100 px-5 py-2 rounded-full font-semibold hover:bg-gray-200">-->
+<!--                        <i class="fa-solid fa-cart-shopping mr-2"></i>Add To Cart-->
+<!--                    </button>-->
+<!--                </div>-->
+<!--            </div>-->
+        </div>
+    </section>
 </div>
+
+
+<!--Company section-->
+<section class="py-12 bg-gray-50">
+    <div class="container mx-auto">
+        <div class="flex flex-wrap justify-center gap-8">
+
+            <!-- Brand Item -->
+            <a href="#!" class="relative block h-24 w-44 overflow-hidden px-5 group">
+                <img src="assets/images/brand/brand_1.png" alt="brand"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-0 group-hover:-mt-5 group-hover:blur-md">
+                <img src="assets/images/brand/brand_1.png" alt="brand hover"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 opacity-0 mt-5 blur-md transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-100 group-hover:mt-0 group-hover:blur-0">
+            </a>
+
+            <!-- Brand Item -->
+            <a href="#!" class="relative block h-24 w-44 overflow-hidden px-5 group">
+                <img src="assets/images/brand/brand_2.png" alt="brand"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-0 group-hover:-mt-5 group-hover:blur-md">
+                <img src="assets/images/brand/brand_2.png" alt="brand hover"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 opacity-0 mt-5 blur-md transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-100 group-hover:mt-0 group-hover:blur-0">
+            </a>
+
+            <!-- Brand Item -->
+            <a href="#!" class="relative block h-24 w-44 overflow-hidden px-5 group">
+                <img src="assets/images/brand/brand_3.png" alt="brand"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-0 group-hover:-mt-5 group-hover:blur-md">
+                <img src="assets/images/brand/brand_3.png" alt="brand hover"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 opacity-0 mt-5 blur-md transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-100 group-hover:mt-0 group-hover:blur-0">
+            </a>
+
+            <!-- Brand Item -->
+            <a href="#!" class="relative block h-24 w-44 overflow-hidden px-5 group">
+                <img src="assets/images/brand/brand_4.png" alt="brand"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-0 group-hover:-mt-5 group-hover:blur-md">
+                <img src="assets/images/brand/brand_4.png" alt="brand hover"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 opacity-0 mt-5 blur-md transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-100 group-hover:mt-0 group-hover:blur-0">
+            </a>
+
+            <!-- Brand Item -->
+            <a href="#!" class="relative block h-24 w-44 overflow-hidden px-5 group">
+                <img src="assets/images/brand/brand_5.png" alt="brand"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-0 group-hover:-mt-5 group-hover:blur-md">
+                <img src="assets/images/brand/brand_5.png" alt="brand hover"
+                     class="absolute top-1/2 left-1/2 max-w-[170px] -translate-x-1/2 -translate-y-1/2 opacity-0 mt-5 blur-md transition-all duration-[600ms] ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:opacity-100 group-hover:mt-0 group-hover:blur-0">
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+<!--Newsletter Section-->
+<section class="py-16 bg-[#051d43]">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center justify-evenly gap-8">
+
+            <!-- Title -->
+            <h2 class="flex items-center text-white text-[25px] leading-none mb-0 font-semibold">
+                <i class="fa-solid fa-paper-plane mr-3"></i>
+                Sign Up for Newsletter
+            </h2>
+
+            <!-- Form -->
+            <form action="#!" class="w-full max-w-xl">
+                <div class="relative">
+                    <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            class="w-full h-[55px] rounded-md border-none px-5 focus:ring-2 focus:ring-pink-400 outline-none"
+                    />
+                    <button
+                            type="submit"
+                            class="absolute top-0 right-0 h-full min-w-[150px] bg-[#f02757] text-white text-[15px] font-medium rounded-r-md capitalize transition-all hover:bg-[#d91f4e]">
+                        Submit
+                    </button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<footer class="text-[#636363] pt-[90px]">
+    <!-- Footer Widgets -->
+    <div class="pb-20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+
+                <!-- About -->
+                <div class="pr-9">
+                    <div class="mb-9">
+                        <a href="index.html" class="inline-block">
+                            <img src="assets/images/logo/logo_1x.png"
+                                 alt="logo" class="max-h-12">
+                        </a>
+                    </div>
+                    <ul class="flex space-x-3">
+                        <li><a href="#!" class="hover:text-[#f02757] text-2xl"><i class="fa-brands fa-youtube"></i></a></li>
+                        <li><a href="#!" class="hover:text-[#f02757] text-2xl"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#!" class="hover:text-[#f02757] text-2xl"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="#!" class="hover:text-[#f02757] text-2xl"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#!" class="hover:text-[#f02757] text-2xl"><i class="fa-brands fa-linkedin"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-black text-[18px] mb-6">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:text-[#f02757]">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-[#f02757]">Contact Us</a></li>
+                        <li><a href="shop.html" class="hover:text-[#f02757]">Products</a></li>
+                        <li><a href="login.html" class="hover:text-[#f02757]">Login</a></li>
+                        <li><a href="register.html" class="hover:text-[#f02757]">Sign Up</a></li>
+                    </ul>
+                </div>
+
+                <!-- Custom Area -->
+                <div>
+                    <h3 class="text-black text-[18px] mb-6">Custom Area</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#!" class="hover:text-[#f02757]">My Account</a></li>
+                        <li><a href="#!" class="hover:text-[#f02757]">Orders</a></li>
+                        <li><a href="#!" class="hover:text-[#f02757]">Tracking List</a></li>
+                        <li><a href="#!" class="hover:text-[#f02757]">Terms</a></li>
+                        <li><a href="#!" class="hover:text-[#f02757]">Privacy Policy</a></li>
+                        <li><a href="#!" class="hover:text-[#f02757]">My Cart</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-black text-[18px] mb-6">Contact Info</h3>
+                    <p class="mb-3">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                    </p>
+
+                    <div class="flex items-center mb-4 justify-content-center ">
+
+                        <i class="fa-solid fa-headphones text-[34px] text-[#636363] mr-5"></i>
+                        <div>
+                            <h4 class="text-[12px] font-normal text-[#282828] mb-2 mr-3">Have any question?</h4>
+                            <span class="block font-sans text-[15px] text-[#282828]">+ 123 456 7890</span>
+                        </div>
+                        <div class="mt-3.5">
+                            <a href="#!"
+                               class="inline-block border border-[#f02757] text-[#f02757] hover:bg-[#f02757] hover:text-white transition-all duration-300 px-6 py-2 rounded">
+                                Live Chat
+                            </a>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="flex space-x-3">
+                        <a href="#!"><img src="assets/images/app_store.png" alt="app_store" class="h-10"></a>
+                        <a href="#!"><img src="assets/images/play_store.png" alt="play_store" class="h-10"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="bg-[#f9f9f9] border-t border-[#f1f1f1] py-5">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-center md:text-left text-[#636363]">
+                    ©2021 <a href="#!" class="text-[#f02757] hover:underline">stowaa</a>. All Rights Reserved.
+                </p>
+                <div class="flex items-center gap-3">
+                    <h4 class="text-black font-medium">Payment:</h4>
+                    <img src="assets/images/payments_icon.png" alt="payment methods" class="h-6">
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="./js/javascript.js"></script>
+<script src="https://kit.fontawesome.com/56458d5148.js" crossorigin="anonymous"></script>
 </body>
 </html>
